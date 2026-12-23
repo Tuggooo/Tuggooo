@@ -113,10 +113,10 @@ def card(filename, title, tag, lines, stack):
   <path d="M16 12 H840 L864 36 V156 H40 L16 132 Z" fill="none" stroke="#3dd6f5" stroke-opacity=".5"/>
   <path d="M840 12 L864 36" stroke="#3dd6f5" stroke-width="2"/>
   <text x="36" y="46" class="cy" font-size="22" font-weight="700">{title}</text>
-  <rect x="620" y="28" width="{16 + len(tag) * 8:.0f}" height="22" fill="none" stroke="#e8b86d" stroke-opacity=".9"/>
-  <text x="630" y="44" class="gd" font-size="13" letter-spacing="1">{tag}</text>
+  <rect x="{820 - (28 + len(tag) * 9):.0f}" y="28" width="{28 + len(tag) * 9:.0f}" height="22" fill="none" stroke="#e8b86d" stroke-opacity=".9"/>
+  <text x="{820 - (28 + len(tag) * 9) + 12:.0f}" y="44" class="gd" font-size="13" letter-spacing="1">{tag}</text>
   {text}
-  <text x="620" y="140" class="dim" font-size="14">{stack}</text>
+  <text x="820" y="140" text-anchor="end" class="dim" font-size="14">{stack}</text>
 </g>
 '''
     (ASSETS / filename).write_text(svg(880, 168, title, body))

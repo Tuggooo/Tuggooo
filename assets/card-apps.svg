@@ -28,12 +28,12 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
   <path d="M16 12 H840 L864 36 V156 H40 L16 132 Z" fill="none" stroke="#3dd6f5" stroke-opacity=".5"/>
   <path d="M840 12 L864 36" stroke="#3dd6f5" stroke-width="2"/>
   <text x="36" y="46" class="cy" font-size="22" font-weight="700">Web and desktop apps</text>
-  <rect x="620" y="28" width="96" height="22" fill="none" stroke="#e8b86d" stroke-opacity=".9"/>
-  <text x="630" y="44" class="gd" font-size="13" letter-spacing="1">INTERFACES</text>
+  <rect x="702" y="28" width="118" height="22" fill="none" stroke="#e8b86d" stroke-opacity=".9"/>
+  <text x="714" y="44" class="gd" font-size="13" letter-spacing="1">INTERFACES</text>
   <text x="36" y="78" class="fg" font-size="16">Next.js and React when a browser fits.</text>
 <text x="36" y="100" class="fg" font-size="16">Electron or a native window when it does not.</text>
 <text x="36" y="122" class="fg" font-size="16">Clear status, then the useful shortcuts.</text>
-  <text x="620" y="140" class="dim" font-size="14">React · Electron · Tailwind</text>
+  <text x="820" y="140" text-anchor="end" class="dim" font-size="14">React · Electron · Tailwind</text>
 </g>
 
 </svg>

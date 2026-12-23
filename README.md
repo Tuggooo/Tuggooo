@@ -25,16 +25,13 @@ Most of the work here is practical software for keeping track of real life: mone
 
 <img src="./assets/projects.svg" width="100%" alt="Projects" />
 
-<table>
-  <tr><td>
-    <a href="https://github.com/Tuggooo/Portfolio-Tracker-Max">
-      <img src="./assets/card-portfolio.svg" width="100%" alt="Portfolio Tracker Max: desktop tracking for investments, cash, rent, and Trading 212 imports" />
-    </a>
-  </td></tr>
-  <tr><td><img src="./assets/card-systems.svg" width="100%" alt="Personal systems for commitments, reminders, and training logs" /></td></tr>
-  <tr><td><img src="./assets/card-apps.svg" width="100%" alt="Web and desktop apps in Next.js, React, and Electron" /></td></tr>
-  <tr><td><img src="./assets/card-unity.svg" width="100%" alt="Unity 6 survivor-style experiments" /></td></tr>
-</table>
+<a href="https://github.com/Tuggooo/Portfolio-Tracker-Max"><img src="./assets/card-portfolio.svg" width="100%" alt="Portfolio Tracker Max: desktop tracking for investments, cash, rent, and Trading 212 imports" /></a>
+
+<img src="./assets/card-systems.svg" width="100%" alt="Personal systems for commitments, reminders, and training logs" />
+
+<img src="./assets/card-apps.svg" width="100%" alt="Web and desktop apps in Next.js, React, and Electron" />
+
+<img src="./assets/card-unity.svg" width="100%" alt="Unity 6 survivor-style experiments" />
 
 Public repositories: [Portfolio Tracker Max](https://github.com/Tuggooo/Portfolio-Tracker-Max) and [portfolioG](https://github.com/Tuggooo/portfolioG), a fork of Portfolio Performance. Other work stays private while it is still being shaped.
 
