@@ -25,18 +25,14 @@ Most of the work here is practical software for keeping track of real life: mone
 
 <img src="./assets/projects.svg" width="100%" alt="Projects" />
 
-<table>
-  <tr>
-    <td width="50%"><img src="./assets/card-portfolio.svg" width="100%" alt="Portfolio Tracker Max: personal desktop edition of Portfolio Performance, with rent tracking and Trading 212 CSV import" /></td>
-    <td width="50%"><img src="./assets/card-systems.svg" width="100%" alt="Personal systems for commitments, reminders, and training logs" /></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/card-apps.svg" width="100%" alt="Web and desktop apps in Next.js, React, and Electron" /></td>
-    <td width="50%"><img src="./assets/card-unity.svg" width="100%" alt="Unity 6 survivor-style experiments" /></td>
-  </tr>
-</table>
+<a href="https://github.com/Tuggooo/Portfolio-Tracker-Max">
+  <img src="./assets/card-portfolio.svg" width="100%" alt="Portfolio Tracker Max: desktop tracking for investments, cash, rent, and Trading 212 imports" />
+</a>
+<img src="./assets/card-systems.svg" width="100%" alt="Personal systems for commitments, reminders, and training logs" />
+<img src="./assets/card-apps.svg" width="100%" alt="Web and desktop apps in Next.js, React, and Electron" />
+<img src="./assets/card-unity.svg" width="100%" alt="Unity 6 survivor-style experiments" />
 
-Public side of the work: [portfolioG](https://github.com/Tuggooo/portfolioG), a fork of Portfolio Performance. A good share of the current work stays private while it is still being shaped.
+Public repositories: [Portfolio Tracker Max](https://github.com/Tuggooo/Portfolio-Tracker-Max) and [portfolioG](https://github.com/Tuggooo/portfolioG), a fork of Portfolio Performance. Other work stays private while it is still being shaped.
 
 <br/>
 
@@ -56,7 +52,7 @@ These cards follow public activity on [@Tuggooo](https://github.com/Tuggooo). Pr
   <img src="https://github-readme-stats.vercel.app/api?username=Tuggooo&show_icons=true&hide_border=true&hide_rank=true&bg_color=0b1c2b&title_color=3dd6f5&text_color=d7e2ea&icon_color=e8b86d" height="170" alt="GitHub stats for Tuggooo" />
   <img src="https://streak-stats.demolab.com/?user=Tuggooo&hide_border=true&background=0b1c2b&stroke=1a4a6b&ring=3dd6f5&fire=e8b86d&currStreakLabel=3dd6f5&sideLabels=d7e2ea&currStreakNum=d7e2ea&sideNums=d7e2ea&dates=8b949e" height="170" alt="GitHub streak for Tuggooo" />
   <br/>
-  <img src="https://github-trophies.vercel.app/?username=Tuggooo&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies for Tuggooo" />
+  <img src="https://github-trophies.vercel.app/?username=Tuggooo&theme=darkhub&column=6&row=1&margin-w=8" alt="GitHub trophies for Tuggooo" />
   <br/>
   <a href="https://github.com/Tuggooo/portfolioG">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tuggooo&repo=portfolioG&hide_border=true&bg_color=0b1c2b&title_color=3dd6f5&text_color=d7e2ea&icon_color=e8b86d" alt="portfolioG repository card" />

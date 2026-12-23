@@ -97,7 +97,7 @@ def section(label, index):
 
 def card(filename, title, tag, lines, stack):
     text = "\n".join(
-        f'<text x="36" y="{108 + i * 20}" class="fg" font-size="13">{line}</text>'
+        f'<text x="36" y="{78 + i * 22}" class="fg" font-size="16">{line}</text>'
         for i, line in enumerate(lines)
     )
     body = f'''
@@ -106,20 +106,20 @@ def card(filename, title, tag, lines, stack):
     <path d="M28 0H0V28" fill="none" stroke="#3dd6f5" stroke-opacity=".06"/>
   </pattern>
 </defs>
-<rect width="440" height="210" fill="#05080d"/>
+<rect width="880" height="168" fill="#05080d"/>
 <g class="ln">
-  <path d="M16 12 H400 L424 36 V198 H40 L16 174 Z" fill="#0b1c2b"/>
-  <path d="M16 12 H400 L424 36 V198 H40 L16 174 Z" fill="url(#grid)"/>
-  <path d="M16 12 H400 L424 36 V198 H40 L16 174 Z" fill="none" stroke="#3dd6f5" stroke-opacity=".5"/>
-  <path d="M400 12 L424 36" stroke="#3dd6f5" stroke-width="2"/>
-  <text x="36" y="46" class="cy" font-size="18" font-weight="700">{title}</text>
-  <rect x="36" y="58" width="{12 + len(tag) * 7.2:.0f}" height="18" fill="none" stroke="#e8b86d" stroke-opacity=".9"/>
-  <text x="44" y="71" class="gd" font-size="11" letter-spacing="1">{tag}</text>
+  <path d="M16 12 H840 L864 36 V156 H40 L16 132 Z" fill="#0b1c2b"/>
+  <path d="M16 12 H840 L864 36 V156 H40 L16 132 Z" fill="url(#grid)"/>
+  <path d="M16 12 H840 L864 36 V156 H40 L16 132 Z" fill="none" stroke="#3dd6f5" stroke-opacity=".5"/>
+  <path d="M840 12 L864 36" stroke="#3dd6f5" stroke-width="2"/>
+  <text x="36" y="46" class="cy" font-size="22" font-weight="700">{title}</text>
+  <rect x="620" y="28" width="{16 + len(tag) * 8:.0f}" height="22" fill="none" stroke="#e8b86d" stroke-opacity=".9"/>
+  <text x="630" y="44" class="gd" font-size="13" letter-spacing="1">{tag}</text>
   {text}
-  <text x="36" y="184" class="dim" font-size="12">{stack}</text>
+  <text x="620" y="140" class="dim" font-size="14">{stack}</text>
 </g>
 '''
-    (ASSETS / filename).write_text(svg(440, 210, title, body))
+    (ASSETS / filename).write_text(svg(880, 168, title, body))
 
 
 def stack():
